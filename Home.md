@@ -14,9 +14,9 @@ Pimax is a Virtual Reality headset vendor who most recently released the [Pimax 
 
 | Headset | Dynamic Foveated Rendering | Fixed Foveated Rendering |
 | --- | --- | --- |
-| HP Reverb G2 Omnicept Edition | Yes | Yes |
-| Meta Quest Pro | Yes<br>Virtual Desktop only (1.29.0 & up)<br>Link Cable/AirLink not supported | Yes |
-| Varjo Aero / VR-3 / XR-3 | Yes | Yes |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Yes | Yes |
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Yes<br>Virtual Desktop only (1.29.0 & up)<br>Link Cable/AirLink not supported | Yes |
+| [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | _Everything else_ | No | Yes [1] |
 
 [1] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
@@ -91,6 +91,12 @@ The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI
 4) You can now uninstall Pimax Play.
 
 5) Copy the `libpvrclient64.dll`, `jsoncpp.dll`, `libzmq-mt-4_3_3.dll` and `VarjoLib.dll` files from the folder created in step 3) into the `%SystemRoot%\System32` folder (aka: `C:\Windows\System32`).
+
+6) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
+
+- [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept)
+- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 
 ## Running
 
