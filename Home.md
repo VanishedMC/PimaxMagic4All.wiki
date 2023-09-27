@@ -45,6 +45,8 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 
 **PLEASE READ ALL THE INSTRUCTIONS BELOW CAREFULLY.**
 
+0) Install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) (if you don't have that already!).
+
 1) Install [Pimax Play](https://pimax.com/pimax-pc) from the Pimax website. This is temporary, you can uninstall it after we grab the necessary files.
 **At time of writing, Pimax Play 1.16 was successfully tested.**
 
