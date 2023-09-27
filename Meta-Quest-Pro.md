@@ -2,6 +2,8 @@
 
 **In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
 
+**YOU MUST USE VIRTUAL DESKTOP 1.29.0 OR HIGHER - LINK CABLE AND AIRLINK ARE NOT SUPPORTED**
+
 ## On the Quest Pro
 
 - Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
