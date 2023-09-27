@@ -97,7 +97,7 @@ The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI
 
 6) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept Edition)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 
