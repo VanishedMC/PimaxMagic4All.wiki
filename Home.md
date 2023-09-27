@@ -51,13 +51,11 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 2) Download the Foveated Rendering Utility from the [Releases](https://github.com/mbucchia/PimaxMagic4All/releases) page. Unzip the Foveated Rendering Utility in the folder of your choice.
 
 3) Go to `%ProgramFiles%\Pimax\Runtime` and copy the `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` files into the folder created in step 2). 
-The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI.exe` file.
+**The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI.exe` file.**
 
 4) You can now uninstall Pimax Play.
 
-5) Copy the `libpvrclient64.dll`, `jsoncpp.dll`, `libzmq-mt-4_3_3.dll` and `VarjoLib.dll` files from the folder created in step 3) into the `%SystemRoot%\System32` folder (aka: `C:\Windows\System32`).
-
-6) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
+5) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
