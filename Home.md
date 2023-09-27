@@ -48,22 +48,27 @@ Eligible applications must meet the following requirements:
 
 Then there are applications that meet all the requirements above, but still will not work. I suggest you try games yourself (see [Troubleshooting](#troubleshooting) for ways to check whether a game is working properly) and see...
 
----
+#### Known to work
 
 Here are a few games I have personally tested and that **appear to work** with PimaxMagic4All:
-- Assetto Corsa
-- Assetto Corsa Competizione
-- Contractors VR
-- Digital Combat Simulator (ST)
-- IL2 Sturmovik
+
+| Game | Note |
+| --- | --- |
+| Assetto Corsa | |
+| Assetto Corsa Competizione | |
+| Contractors VR | |
+| Digital Combat Simulator | DCS Single-threaded<br>If using DCS Multi-threaded, use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
+| Half-Life: Alyx | Requires command line parameters: `-console -vconsole +vr_msaa 2` |
+| IL2 Sturmovik | |
+| iRacing | OpenVR mode<br>If using OpenXR, use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) instead |
 
 According to Pimax users, there are many more games working with Pimax Foveated Rendering (Skyrim VR, rFactor 2, Half-Life: Alyx, Boneworks, Elite Dangerous...), though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
 
----
+#### Do not work
 
 Here are examples of applications that **do not work** with Pimax Foveated Rendering (and why).
 
-| Why? | Applications | Note |
+| Why? | Games | Note |
 | --- | --- | --- |
 | Uses OpenXR | Microsoft Flight Simulator, Digital Combat Simulator (MT), Pavlov VR... | Use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) or [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
 | Uses Vulkan | No Man's Sky, X-Plane 11 & 12... | |
@@ -98,13 +103,13 @@ Double-click `DFR-UI.exe`.
 
 **If you want to run a game WITHOUT Foveated Rendering, you can simply make sure that `DFR-UI` is NOT OPEN when you start your game!**
 
-![image](images/no-app.png)
+![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/ac7b2268-5d72-45b4-b297-395492a7501c)
 
 Start SteamVR and the game of your choice. Enable Foveated Rendering in the user interface through the setting of your choice (Maximum means best performance but possibly more noticeable degradation in quality).
 
 If all went well, you will now have foveated rendering in your app. In case of doubt, see [Troubleshooting](#troubleshooting) for ways to check whether a game is working properly.
 
-![image](images/fr-on.png)
+![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/df9d8eb5-eb59-4480-b76b-42bcdfe5f837)
 
 ## Frequently Asked Questions (FAQ)
 
@@ -160,4 +165,4 @@ That line means that the process was successfully hooked and foveated rendering 
 
 In _certain applications_ (not all), the "Debug Mode" option can be used to visualize the eye gaze. This can both show that eye tracking is working, and also that variable rate shading is being injected into the application.
 
-![image](images/fr-debug.png)
+![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/8e482be7-e9f6-4fb6-8636-3faeedc0e0cf)
