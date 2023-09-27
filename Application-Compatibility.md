@@ -17,13 +17,15 @@ Here are a few games my beta testes and I have run and that **appear to work** w
 | --- | --- |
 | Assetto Corsa | |
 | Assetto Corsa Competizione | |
-| Boneworks | |
 | Contractors VR | |
 | Digital Combat Simulator | DCS Single-threaded<br>If using DCS Multi-threaded, use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
 | Elite Dangerous | |
 | Half-Life: Alyx | Requires command line parameters: `-console -vconsole +vr_msaa 2` |
 | IL2 Sturmovik | |
+| In Death | |
 | iRacing | OpenVR mode<br>If using OpenXR, use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) instead |
+| Kayak VR | |
+| Legendary Tales | |
 | Skyrim VR | |
 
 According to Pimax users, there are many more games working with Pimax Foveated Rendering (Skyrim VR, rFactor 2, Half-Life: Alyx, Boneworks, Elite Dangerous...), though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
