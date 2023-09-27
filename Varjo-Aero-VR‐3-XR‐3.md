@@ -1,8 +1,6 @@
-# Instructions for Varjo Aero/VR-3/XR-3
-
 **In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) on your PC, you must complete all of the steps below in order to use eye tracking with your Varjo Aero / VR-3 / XR-3!**
 
-## On the PC
+# On the PC
 
 - Open the _Varjo Base_ application on your PC, then in the 'System tab', under 'Privacy', toggle 'Allow eye tracking' to on.
 
