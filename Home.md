@@ -91,9 +91,7 @@ These are the only files you need, you can then uninstall Pimax Client entirely.
 4) Copy the `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` files obtained in step 2) into the folder created in step 3).
 The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI.exe` file.
 
-5) Copy the `libpvrclient64.dll` and `VarjoLib.dll` files from the folder created in step 3) into the `%SystemRoot%\System32` folder (aka: `C:\Windows\System32`).
-
-6) (For Varjo users) Start Varjo Base and make sure eye tracking is calibrated and allowed for applications (search 'Privacy' settings under 'System').
+5) Copy the `libpvrclient64.dll`, `jsoncpp.dll`, `libzmq-mt-4_3_3.dll` and `VarjoLib.dll` files from the folder created in step 3) into the `%SystemRoot%\System32` folder (aka: `C:\Windows\System32`).
 
 ## Running
 
