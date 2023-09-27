@@ -50,17 +50,20 @@ Then there are applications that meet all the requirements above, but still will
 
 #### Known to work
 
-Here are a few games I have personally tested and that **appear to work** with PimaxMagic4All:
+Here are a few games my beta testes and I have run and that **appear to work** with PimaxMagic4All:
 
 | Game | Note |
 | --- | --- |
 | Assetto Corsa | |
 | Assetto Corsa Competizione | |
+| Boneworks | |
 | Contractors VR | |
 | Digital Combat Simulator | DCS Single-threaded<br>If using DCS Multi-threaded, use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
+| Elite Dangerous | |
 | Half-Life: Alyx | Requires command line parameters: `-console -vconsole +vr_msaa 2` |
 | IL2 Sturmovik | |
 | iRacing | OpenVR mode<br>If using OpenXR, use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) instead |
+| Skyrim VR | |
 
 According to Pimax users, there are many more games working with Pimax Foveated Rendering (Skyrim VR, rFactor 2, Half-Life: Alyx, Boneworks, Elite Dangerous...), though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
 
