@@ -1,5 +1,3 @@
-# Application Compatibility
-
 Pimax Foveated Rendering does not work in all applications.
 
 Eligible applications must meet the following requirements:
@@ -11,7 +9,7 @@ Eligible applications must meet the following requirements:
 
 Then there are applications that meet all the requirements above, but still will not work. I suggest you try games yourself (see [Troubleshooting](#troubleshooting) for ways to check whether a game is working properly) and see...
 
-## Known to work
+# Known to work
 
 Here are a few games my beta testes and I have run and that **appear to work** with PimaxMagic4All:
 
@@ -30,7 +28,7 @@ Here are a few games my beta testes and I have run and that **appear to work** w
 
 According to Pimax users, there are many more games working with Pimax Foveated Rendering (Skyrim VR, rFactor 2, Half-Life: Alyx, Boneworks, Elite Dangerous...), though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
 
-## Do not work
+# Do not work
 
 Here are examples of applications that **do not work** with Pimax Foveated Rendering (and why).
 
