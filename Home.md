@@ -39,7 +39,7 @@ Older Nvidia GPU architectures (such as Nvidia GTX 1000 series) **do not work**.
 
 Pimax Foveated Rendering does not work in all applications.
 
-See more details on the [Application Compatibility page]((../wiki/Application-Compatibility).
+See more details on the [Application Compatibility page](../wiki/Application-Compatibility).
 
 ## Installing
 
