@@ -1,14 +1,12 @@
-# Pimax Foveated Rendering for All
-
-## What does it do?
+# What does it do?
 
 This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax. It re-implements a few parts of the Pimax PVR API (publicly available [from Pimax's website](https://developer.pimax.com/document/sdk/native/native-pc-xr-sdk.html)) to allow the Pimax Foveated Rendering code to run without the rest of the Pimax software. It uses the `MagicAttach` tool available from the Pimax Play software to initiate Foveated Rendering into the currently running SteamVR OpenVR application.
 
 Pimax is a Virtual Reality headset vendor who most recently released the [Pimax Crystal](https://pimax.com/crystal/), a high-end headset with support for eye tracking and therefore Dynamic Foveated Rendering (DFR) through their software suite.
 
-## Compatibility
+# Compatibility
 
-### Headset Compatibility
+## Headset Compatibility
 
 **!!! IF YOU USE A PIMAX HEADSET YOU DO NOT NEED THIS UTILITY !!!**
 
@@ -21,7 +19,7 @@ Pimax is a Virtual Reality headset vendor who most recently released the [Pimax 
 
 [1] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
 
-### GPU Compatibility
+## GPU Compatibility
 
 Pimax Foveated Rendering uses Variable Rate Shading (VRS) with Direct3D 11, therefore only some GPUs are capable of using it.
 
@@ -35,13 +33,13 @@ Pimax Foveated Rendering uses Variable Rate Shading (VRS) with Direct3D 11, ther
 
 Older Nvidia GPU architectures (such as Nvidia GTX 1000 series) **do not work**. AMD GPUs (including RX 7900 XTX) **do not work**. Intel ARC GPUs **do not work**.
 
-### Application Compatibility
+## Application Compatibility
 
 Pimax Foveated Rendering does not work in all applications.
 
 See more details on the [Application Compatibility page](../wiki/Application-Compatibility).
 
-## Installing
+# Installing
 
 **PLEASE READ ALL THE INSTRUCTIONS BELOW CAREFULLY.**
 
@@ -65,7 +63,7 @@ The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 
-## Running
+# Running
 
 Double-click `DFR-UI.exe`.
 
@@ -81,7 +79,7 @@ If all went well, you will now have foveated rendering in your app. In case of d
 
 ![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/df9d8eb5-eb59-4480-b76b-42bcdfe5f837)
 
-## Frequently Asked Questions (FAQ)
+# Frequently Asked Questions (FAQ)
 
 **Q:** Is game XYZ compatible?
 
@@ -105,15 +103,15 @@ If all went well, you will now have foveated rendering in your app. In case of d
 
 **A:** You have no choice but to restore the original `libpvrclient64.dll` from Pimax before using your Pimax headset and copy back the PimaxMagic4All copy of it into your System folder when switching to your other headset.
 
-## Troubleshooting
+# Troubleshooting
 
-### First things to try
+## First things to try
 
 - Restart the `DFR-UI.exe` utility.
 
 - Try pressing the "Try Re-Attach" button.
 
-### Via log file
+## Via log file
 
 You can inspect the log file at the bottom of the `DFR-UI` tool (which is loaded from `%LocalAppData%\PvrEmu\PvrEmu.log`).
 
@@ -131,7 +129,7 @@ If you see the lines above, it's a good start, the loading into the game process
 
 That line means that the process was successfully hooked and foveated rendering is possible. If you don't see that, then the app cannot support foveated rendering.
 
-### Via debug mode
+## Via debug mode
 
 In _certain applications_ (not all), the "Debug Mode" option can be used to visualize the eye gaze. This can both show that eye tracking is working, and also that variable rate shading is being injected into the application.
 
