@@ -27,6 +27,7 @@ Here are a few games my beta testes and I have run and that **appear to work** w
 | Kayak VR | |
 | Legendary Tales | |
 | Skyrim VR | |
+| Zero Caliber VR | |
 
 According to Pimax users, there are many more games working with Pimax Foveated Rendering (Skyrim VR, rFactor 2, Half-Life: Alyx, Boneworks, Elite Dangerous...), though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
 
