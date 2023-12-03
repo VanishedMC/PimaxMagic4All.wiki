@@ -15,20 +15,26 @@ Here are a few games my beta testes and I have run and that **appear to work** w
 
 | Game | Note |
 | --- | --- |
+| Arizona Sunshine | |
 | Assetto Corsa | |
 | Assetto Corsa Competizione | |
-| Contractors VR | Steam edition only<br>Start in SteamVR mode, not Oculus mode! |
+| Boneworks | |
+| Contractors VR | |
 | Digital Combat Simulator | DCS Single-threaded<br>If using DCS Multi-threaded, use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
-| Elite Dangerous | Start in SteamVR mode, not Oculus mode! |
+| Elite Dangerous | |
+| Fallout 4 VR | |
 | Half-Life: Alyx | Requires command line parameters: `-console -vconsole +vr_msaa 2` |
 | In Death | |
+| Into the Radius | |
 | iRacing | OpenVR mode<br>If using OpenXR, use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) instead |
 | Kayak VR | |
 | Legendary Tales | |
 | Skyrim VR | |
+| Subnautica | |
+| The Walking Dead: Saints & Sinners (1&2) | |
 | Zero Caliber VR | |
 
-According to Pimax users, there are many more games working with Pimax Foveated Rendering (Skyrim VR, rFactor 2, Half-Life: Alyx, Boneworks, Elite Dangerous...), though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
+According to Pimax users, there are many more games working with Pimax Foveated Rendering, though I have not tested them personally and cannot confirm they work with PimaxMagic4All.
 
 # Do not work
 
