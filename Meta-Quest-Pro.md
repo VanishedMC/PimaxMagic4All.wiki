@@ -23,4 +23,14 @@
 
 # With Steam Link
 
-Coming Soon!
+## On the Quest Pro
+
+- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+
+## On the PC
+
+- Open the SteamVR settings, make sure that 'Advanced Settings' is set to 'Show', then under 'Steam Link', turn on 'Enable OSC' and 'Share eye tracking data to other apps on this PC via OSC'. Then under 'OSC Output Port', select '9015 (Custom: VRCFT, ETC.)'.
+
+  ![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/10cd780a-5dca-4cc3-84ba-43a78bfb8c89)
