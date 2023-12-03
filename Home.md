@@ -14,7 +14,7 @@ Pimax is a Virtual Reality headset vendor who most recently released the [Pimax 
 | --- | --- | --- |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Virtual Desktop | Yes | Yes |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| _Coming soon_ | Yes |
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| Yes | Yes |
 | Meta Quest Pro with Oculus Link| No [1] | Yes |
 | [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | _Everything else_ | No | Yes [2] |
