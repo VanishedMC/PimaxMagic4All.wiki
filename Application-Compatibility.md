@@ -17,9 +17,10 @@ Here are a few games my beta testes and I have run and that **appear to work** w
 | --- | --- |
 | Assetto Corsa | |
 | Assetto Corsa Competizione | |
-| Contractors VR | |
+| Contractors VR | Steam edition only<br>
+Start in SteamVR mode, not Oculus mode! |
 | Digital Combat Simulator | DCS Single-threaded<br>If using DCS Multi-threaded, use [Quad-Views-Foveated](https://github.com/mbucchia/Quad-Views-Foveated/wiki) instead |
-| Elite Dangerous | |
+| Elite Dangerous | Start in SteamVR mode, not Oculus mode! |
 | Half-Life: Alyx | Requires command line parameters: `-console -vconsole +vr_msaa 2` |
 | In Death | |
 | iRacing | OpenVR mode<br>If using OpenXR, use [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) instead |
