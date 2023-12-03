@@ -1,6 +1,7 @@
 **In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
 
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR STEAM LINK AND VIRTUAL DESKTOP - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
+
 **OCULUS LINK IS NOT SUPPORTED**
 
 - [Virtual Desktop](#with-virtual-desktop)
