@@ -1,6 +1,6 @@
 # What does it do?
 
-This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Meta Quest Pro, Varjo Aero and HP Reverb G2 Omnicept.
+This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Meta Quest Pro, PlayStation VR2, Varjo Aero and HP Reverb G2 Omnicept.
 
 It re-implements a few parts of the Pimax PVR API (publicly available [from Pimax's website](https://developer.pimax.com/document/sdk/native/native-pc-xr-sdk.html)) to allow the Pimax Foveated Rendering code to run without the rest of the Pimax software. It uses the `MagicAttach` tool available from the Pimax Play software to initiate Foveated Rendering into the currently running SteamVR OpenVR application.
 
