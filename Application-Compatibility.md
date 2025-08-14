@@ -7,7 +7,7 @@ Eligible applications must meet the following requirements:
 - Use Direct3D 11;
 - Allow 3rd party code injection (which is blocked by software such as Easy Anti-Cheat).
 
-Then there are applications that meet all the requirements above, but still will not work. I suggest you try games yourself (see [Troubleshooting](#troubleshooting) for ways to check whether a game is working properly) and see...
+Then there are applications that meet all the requirements above, but still will not work. I suggest you try games yourself (see [Troubleshooting](Home#troubleshooting) for ways to check whether a game is working properly) and see...
 
 # Known to work
 
