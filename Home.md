@@ -1,6 +1,6 @@
 # What does it do?
 
-This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Meta Quest Pro, PlayStation VR2, Varjo Aero and HP Reverb G2 Omnicept.
+This utility lets you use the Pimax Foveated Rendering feature with headsets other than Pimax, such as the Meta Quest Pro, PlayStation VR2, Play For Dream, Varjo Aero and HP Reverb G2 Omnicept.
 
 It re-implements a few parts of the Pimax PVR API (publicly available [from Pimax's website](https://developer.pimax.com/document/sdk/native/native-pc-xr-sdk.html)) to allow the Pimax Foveated Rendering code to run without the rest of the Pimax software. It uses the `MagicAttach` tool available from the Pimax Play software to initiate Foveated Rendering into the currently running SteamVR OpenVR application.
 
@@ -18,6 +18,7 @@ Pimax is a Virtual Reality headset vendor who most recently released the [Pimax 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| Yes | Yes |
 | Meta Quest Pro with Oculus Link| No [1] | Yes |
 | [PlayStation VR2](../wiki/PlayStation-VR2) | Yes [2] | Yes |
+| [Play For Dream](../wiki/Play-For-Dream) with Virtual Desktop | Yes | Yes |
 | [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
 | _Everything else_ | No | Yes [3] |
@@ -58,10 +59,11 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 
 3) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
-- [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [PlayStation VR2](../wiki/PlayStation-VR2)
+- [Play For Dream](../wiki/Play-For-Dream)
+- [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
 # Running
 
@@ -140,7 +142,7 @@ In _certain applications_ (not all), the "Debug Mode" option can be used to visu
 You probably don't need to do this, but just in case Pimax publishes significant fixes/improvements...
 
 1) Install [Pimax Play](https://pimax.com/pimax-pc) from the Pimax website. This is temporary, you can uninstall it after we grab the necessary files.
-**At time of writing, Pimax Play 1.16 was successfully tested.**
+**At time of writing, Pimax Play 1.41.2 is what is included in the binary release.**
 
 2) Go to `%ProgramFiles%\Pimax\Runtime` and copy the `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` files into the folder where you installed the Foveated Rendering Utility.
 **The `LibMagicD3D1164.dll` and `MagicAttach_x64.exe` shall be next to the `DFR-UI.exe` file.**
