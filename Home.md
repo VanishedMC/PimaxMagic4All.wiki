@@ -33,9 +33,7 @@ Pimax Foveated Rendering uses Variable Rate Shading (VRS) with Direct3D 11, ther
 
 | Graphics card | Supported |
 | --- | --- |
-| Nvidia RTX 4000 series | Yes |
-| Nvidia RTX 3000 series | Yes |
-| Nvidia RTX 2000 series | Yes |
+| Nvidia RTX 2000 series & above | Yes |
 | Nvidia GTX 1600 series | Yes |
 | _Everything else_ | No |
 
