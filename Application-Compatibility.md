@@ -19,7 +19,7 @@ Here are a few games my beta testers and I have run and that **appear to work** 
 
 - Game **must be started in SteamVR mode**. If you previously selected a specific start mode, go to Properties -> General -> Launch options to change that mode.
 
-- You can search online for "Pimax DFR compatibility" to find a more accurate list than below.
+- There is a ["Pimax DFR compatibility"](https://docs.google.com/spreadsheets/d/16GNwXAVCjUF9vCW6ubiUPQT00hZ7hRT5K_sbO6P9nYc/edit?usp=sharing) list that some may find more accurate than the list below.
 
 ![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/5f23c589-568a-410b-890b-310dc8e7fd98)
 
