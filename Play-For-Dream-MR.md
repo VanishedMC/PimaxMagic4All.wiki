@@ -1,4 +1,4 @@
-**In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) program on your PC, you must complete all of the steps below in order to use eye tracking with your Play For Dream!**
+**In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) program on your PC, you must complete all of the steps below in order to use eye tracking with your Play For Dream MR!**
 
 # With Virtual Desktop
 
