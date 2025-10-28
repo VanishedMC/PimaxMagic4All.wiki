@@ -2,7 +2,7 @@
 
 # With Virtual Desktop
 
-## On the Play For Dream
+## On the Play For Dream MR
 
 - Ensure that eye tracking is enabled on your Play For Dream, and you have performed calibration. 
 
