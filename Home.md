@@ -18,7 +18,8 @@ Pimax is a Virtual Reality headset vendor who most recently released the [Pimax 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| Yes | Yes |
 | Meta Quest Pro with Oculus Link| No [1] | Yes |
 | [PlayStation VR2](../wiki/PlayStation-VR2) with [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) | Yes | Yes |
-| [Play For Dream](../wiki/Play-For-Dream) with Virtual Desktop | Yes | Yes |
+| [Play For Dream MR](../wiki/Play-For-Dream-MR) with Virtual Desktop | Yes | Yes |
+| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
 | [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
 | _Everything else_ | No | Yes [2] |
@@ -57,7 +58,8 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [PlayStation VR2](../wiki/PlayStation-VR2)
-- [Play For Dream](../wiki/Play-For-Dream)
+- [Play For Dream](../wiki/Play-For-Dream-MR)
+- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
