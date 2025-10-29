@@ -6,6 +6,6 @@
 
 - Ensure that eye tracking is enabled on your Play For Dream, and you have performed calibration. 
 
-- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward face/eye tracking to PC'.
+- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward tracking data'.
 
-  ![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/3e101c14-1fee-4b77-bfa7-808a84d16c1e)
+  ![image](https://github.com/user-attachments/assets/71403ee5-e37f-457a-974d-a768becd7daf)
