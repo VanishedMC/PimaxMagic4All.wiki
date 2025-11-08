@@ -135,6 +135,12 @@ In _certain applications_ (not all), the "Debug Mode" option can be used to visu
 
 ![image](https://github.com/mbucchia/PimaxMagic4All/assets/69611560/8e482be7-e9f6-4fb6-8636-3faeedc0e0cf)
 
+# Donate
+
+Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation.
+
+Thank you!
+
 # Updating the LibMagic DLLs
 
 You probably don't need to do this, but just in case Pimax publishes significant fixes/improvements...
