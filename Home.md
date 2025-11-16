@@ -26,7 +26,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | Somnium VR1 | No [2] | Yes |
 | Pico 4 Enterprise | No [2] | Yes |
 | Vive Pro Eye | No [3] | Yes |
-| Valve Steam Frame with SteamLink | Likely | Yes |
+| Valve Steam Frame with SteamLink | Likely Yes | Yes |
 | _Everything else_ | No | Yes [4] |
 
 [1] Support with Oculus Link is not possible as Meta does not expose a low-level public API to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
