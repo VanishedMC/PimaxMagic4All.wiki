@@ -22,11 +22,20 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
 | [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
-| _Everything else_ | No | Yes [2] |
+| Bigscreen Beyond 2e | No [2] | Yes |
+| Somnium VR1 | No [2] | Yes |
+| Pico 4 Enterprise | No [2] | Yes |
+| Vive Pro Eye | No [3] | Yes |
+| Valve Steam Frame with SteamLink | Likely | Yes |
+| _Everything else_ | No | Yes [4] |
 
-[1] Support with Oculus Link is not possible as Meta does not expose a public API to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
+[1] Support with Oculus Link is not possible as Meta does not expose a low-level public API to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
 
-[2] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
+[2] These headsets do not expose a low-level public API to retrieve eye tracking data.
+
+[3] The developer doesn't have time and/or resources to develop support.
+
+[3] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
 
 ## GPU Compatibility
 
