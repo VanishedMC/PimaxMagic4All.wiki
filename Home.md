@@ -49,6 +49,8 @@ Pimax Foveated Rendering uses Variable Rate Shading (VRS) with Direct3D 11, ther
 
 Older Nvidia GPU architectures (such as Nvidia GTX 1000 series) **do not work**. AMD GPUs (including RX 7900 XTX) **do not work**. Intel ARC GPUs **do not work**.
 
+**These limitations are imposed by the graphics card vendors: only Nvidia had made the effort to support VRS with Direct3D 11, while AMD and Intel have elected to not support it**.
+
 ## Application Compatibility
 
 Pimax Foveated Rendering does not work in all applications.
@@ -67,7 +69,7 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [PlayStation VR2](../wiki/PlayStation-VR2)
-- [Play For Dream](../wiki/Play-For-Dream-MR)
+- [Play For Dream MR](../wiki/Play-For-Dream-MR)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
