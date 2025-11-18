@@ -35,7 +35,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 
 [3] The developer doesn't have time and/or resources to develop support.
 
-[3] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
+[4] Compatibility in Fixed Foveated Rendering mode on all headsets is only indicative. I do not own every single headset in existence to try it out!
 
 ## GPU Compatibility
 
