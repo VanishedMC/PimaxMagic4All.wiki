@@ -22,7 +22,7 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
 | [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
-| Bigscreen Beyond 2e | No [2] | Yes |
+| Bigscreen Beyond 2e | _In development_ | Yes |
 | Somnium VR1 | No [2] | Yes |
 | Pico 4 Enterprise | No [2] | Yes |
 | Vive Pro Eye | No [3] | Yes |
