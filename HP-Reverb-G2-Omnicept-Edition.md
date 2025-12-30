@@ -1,7 +1,5 @@
 **In addition to [downloading and installing PimaxMagic4All ](../wiki/#installing) on your PC, you must complete all of the steps below in order to use eye tracking with your HP Reverb G2 Omnicept Edition!**
 
-# On the PC
-
 - Install the [HP Omnicept Runtime](https://developers.hp.com/omnicept/downloads/hp-omnicept-runtime).
 
 - From the _HP Omnicept Tray_, open the 'Settings' page, and under 'General' -> 'Omnicept Client Approval Settings', toggle the 'Require user approval for Omnicept clients using sensor data' to Off.
