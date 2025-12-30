@@ -14,19 +14,19 @@ Pimax is a Virtual Reality headset vendor, known for their [Pimax Crystal, Cryst
 
 | Headset | Dynamic Foveated Rendering | Fixed Foveated Rendering |
 | --- | --- | --- |
+| [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e) | Yes | Yes |
+| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Virtual Desktop | Yes | Yes |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) with Steam Link| Yes | Yes |
 | Meta Quest Pro with Oculus Link| No [1] | Yes |
+| Pico 4 Enterprise | No [2] | Yes |
 | [PlayStation VR2](../wiki/PlayStation-VR2) with [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) | Yes | Yes |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) with Virtual Desktop | Yes | Yes |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) with Virtual Desktop | Yes | Yes |
-| [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | Yes | Yes |
-| Bigscreen Beyond 2e | _In development_ | Yes |
 | Somnium VR1 | No [2] | Yes |
-| Pico 4 Enterprise | No [2] | Yes |
-| Vive Pro Eye | No [3] | Yes |
 | Valve Steam Frame with SteamLink | Likely Yes | Yes |
+| [Varjo Aero / VR-3 / XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Yes |
+| Vive Pro Eye | No [3] | Yes |
 | _Everything else_ | No | Yes [4] |
 
 [1] Support with Oculus Link is not possible as Meta does not expose a low-level public API to retrieve eye tracking data. Please use Virtual Desktop or Steam Link instead.
@@ -67,12 +67,13 @@ See more details on the [Application Compatibility page](../wiki/Application-Com
 
 3) Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
+- [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
 # Running
 
