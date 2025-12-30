@@ -3,7 +3,8 @@
 ### Bigscreens official software
 - Follow the [Bigscreen eye tracking setup guide](https://store.bigscreenvr.com/blogs/beyond/dynamic-foveated-rendering-early-access-setup-guide). You can ignore the steps referring to "Quad views", since we're not using that here.
   - Enable `VRChat OSC`
-<img width="602" height="498" alt="BeyondET_xWnhGvUPLD" src="https://github.com/user-attachments/assets/5ded947b-aab1-4167-ac75-b98724ce16ab" />
+<img width="602" height="498" alt="BeyondET_mSDM96zQVj" src="https://github.com/user-attachments/assets/ef9da3fa-570a-4edf-9d76-144164b8d665" />
+
 
   - Under `advanced settings`, update the `OSC Send Port` to 9020
 <img width="602" height="498" alt="BeyondET_w5u9NaF53S" src="https://github.com/user-attachments/assets/f2ec1a04-5402-48d9-b96b-fe3340e78ca8" />
