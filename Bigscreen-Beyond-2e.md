@@ -2,10 +2,16 @@
 
 ### Bigscreens official software
 - Follow the [Bigscreen eye tracking setup guide](https://store.bigscreenvr.com/blogs/beyond/dynamic-foveated-rendering-early-access-setup-guide). You can ignore the steps referring to "Quad views", since we're not using that here.
-  - Under `advanced settings`, update the `OSC Send Port` to 9020
+  - Enable `VRChat OSC`
+<img width="602" height="498" alt="BeyondET_xWnhGvUPLD" src="https://github.com/user-attachments/assets/5ded947b-aab1-4167-ac75-b98724ce16ab" />
 
+  - Under `advanced settings`, update the `OSC Send Port` to 9020
+<img width="602" height="498" alt="BeyondET_w5u9NaF53S" src="https://github.com/user-attachments/assets/f2ec1a04-5402-48d9-b96b-fe3340e78ca8" />
 
 ### Third party solution Babble
 - Instead, you can opt to use [Baballonia eye tracking](https://github.com/Project-Babble/Baballonia)
   - Under `Settings` > `OSC`, change the `Send port` to 9020
-  - Under `VRChat`, make sure `Use Native VRC Eye Tracking` is enabled
+<img width="1375" height="1031" alt="Baballonia Desktop_BQLP7YhV6Q" src="https://github.com/user-attachments/assets/3c8dcc94-b58d-4813-9eb0-ed10594e29ff" />
+
+  - Under `VRChat` make sure `Use Native VRC Eye Tracking` is enabled
+<img width="1375" height="1031" alt="Baballonia Desktop_TmrHAVlV1S" src="https://github.com/user-attachments/assets/15f2566b-4008-480d-8dcc-3a918fb2cb67" />
